@@ -5,7 +5,7 @@ rich-text documents with role-based access.
 
 Built for the Ajaia AI-Native Full Stack Developer assignment.
 
-- **Live app:** _<add your Vercel URL here>_
+- **Live app:** <https://ajaia-docs-seven-rho.vercel.app>
 - **Walkthrough video:** see `VIDEO.md`
 - **Architecture note:** [`ARCHITECTURE.md`](./ARCHITECTURE.md)
 - **AI workflow note:** [`AI-WORKFLOW.md`](./AI-WORKFLOW.md)

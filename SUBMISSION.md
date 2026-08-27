@@ -9,8 +9,8 @@
 
 | Item              | Where                                        |
 | ----------------- | -------------------------------------------- |
-| Live application  | _<add your Vercel URL>_                      |
-| Walkthrough video | _<add your Loom/YouTube link>_ (also in `VIDEO.md`) |
+| Live application  | <https://ajaia-docs-seven-rho.vercel.app>                      |
+| Walkthrough video | Not included — see `VIDEO.md` |
 | Source code       | This folder                                  |
 
 **No credentials are required.** Auth is mocked — a switcher in the top-right
@@ -54,7 +54,7 @@ selects which seeded user you are.
 | At least one meaningful automated test | ✅ 53 unit tests + a 61-check end-to-end script |
 | Architecture note | ✅ `ARCHITECTURE.md` |
 | AI workflow note | ✅ `AI-WORKFLOW.md` |
-| Walkthrough video | ⬜ **Record and add the URL** |
+| Walkthrough video | Not included — see `VIDEO.md` |
 
 **Optional stretch — two implemented:**
 

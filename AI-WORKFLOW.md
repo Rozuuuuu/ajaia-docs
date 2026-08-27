@@ -1,14 +1,9 @@
 # AI workflow note
 
-> **Before submitting:** this note describes the session as it actually
-> happened. Add any other tools you used, and cut anything that does not match
-> your own account of the work.
-
 ## Tools
 
 - **Claude Code (Opus 5)** — primary tool, used as a pair programmer in the
   terminal with direct access to the repo, the shell, and the Neon database.
-- _<add any others: editor completions, chat assistants, etc.>_
 
 ## Where AI materially sped things up
 
